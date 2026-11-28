@@ -1,4 +1,3 @@
-rawat@Saksham_Rawat MINGW64 ~ $ nano PROGRESS.md~cd ~/developer-portfolio nano PROGRESS.md rawat@Saksham_Rawat MINGW64 ~ $
 # Coding Platform Progress Tracker
 # Updated: 28 November 2026
 ---

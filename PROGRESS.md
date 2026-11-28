@@ -1,19 +1,18 @@
-rawat@Saksham_Rawat MINGW64 ~ $ nano PROGRESS.md~cd ~/developer-portfolio nano PROGRESS.md rawat@Saksham_Rawat MINGW64 ~ $
 # Coding Platform Progress Tracker
 # Updated: 28 November 2026
 ---
 ## HackerRank
-- Profile URL : https://www.hackerrank.com/profile/Saksham Rawat
+- Profile URL : https://www.hackerrank.com/profile/h2601010037
 - Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
 - Skill test taken : Python (Basic)
-- Certificate : Pending
+- Certificate : Earned | 28 Nov 2026, ID B462526A5D6C
 ## LeetCode
-- Profile URL : https://leetcode.com/u/YOUR_USERNAME
+- Profile URL : https://leetcode.com/u/Saksham_rwt__
 - Easy attempted : 2 (Two Sum, Palindrome Number)
-- Easy solved : 0
-- Medium attempted : 0
+- Easy solved : 07
+- Medium attempted : 05
 ## freeCodeCamp
-- Profile URL : https://www.freecodecamp.org/YOUR_USERNAME
+- Profile URL : https://www.freecodecamp.org/fcc-24a4b377-bf64-46e7-91bf-ddeed23384be
 - Current track : Responsive Web Design
 - Steps completed : 25 / approx. 300 hours for full certification
 ---
